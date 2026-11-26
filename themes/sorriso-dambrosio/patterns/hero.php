@@ -10,8 +10,11 @@
  */
 
 /*
- * Immagine: 2225 "Team Studio D'Ambrosio" (2500x1000, 5:2), i tre dottori
- * sulla destra, finestra e orchidee sulla sinistra.
+ * Immagine: 2265 "Team Studio D'Ambrosio" (2500x1000, 5:2), i tre dottori
+ * sulla destra, finestra e orchidee sulla sinistra. E' la 2225 con due
+ * ritocchi chiesti dal dottore (26/11): il logo adesivo sul vetro, fotografato
+ * da dentro e quindi specchiato, e' raddrizzato; sulla polo di Giuseppe c'e'
+ * il ricamo «da», ripreso dalla foto originale 2240. La 2225 resta in libreria.
  *
  * Una sola immagine per tutte le larghezze (niente piu' il secondo file
  * verticale sotto i 782px): e' larga abbastanza (5:2) da restare leggibile
@@ -19,7 +22,7 @@
  * cosi' il ritaglio — a tutta pagina sopra i 1120px, nel suo 3:2 impilato
  * sotto — toglie sempre dalla finestra a sinistra, mai da un dottore.
  */
-$sd_photo_id = 2225;
+$sd_photo_id = 2265;
 
 $sd_photo        = sorriso_dambrosio_image_url( $sd_photo_id, 'full' );
 $sd_photo_srcset = wp_get_attachment_image_srcset( $sd_photo_id, 'full' );
